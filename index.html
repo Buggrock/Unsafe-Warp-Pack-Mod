@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Unsafe Warp Pack for Helldivers 2. See all three warp modes in action and learn the controls for solo and co-op.">
+  <title>Unsafe Warp Pack · Helldivers 2 mod</title>
+  <link rel="icon" href="assets/warp-pack.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap top">
+    <a class="brand" href="#top"><img src="assets/warp-pack.png" width="32" height="32" alt=""> Unsafe Warp Pack</a>
+    <nav aria-label="Page sections"><a href="#gameplay">Gameplay</a><a href="#install">Install</a><a href="#controls">Controls</a><a href="#target-lock">Target lock</a></nav>
+  </div></header>
+  <main id="top">
+    <section class="wrap hero" aria-labelledby="title">
+      <div>
+        <p class="edition">v0.18.102 <span>/</span> Solo &amp; co-op</p>
+        <h1 id="title">Unsafe<br>Warp Pack</h1>
+        <p class="lede">Blink through a patrol, circle a marked enemy, or spend your LIFT-182 on a charged jump that fractures the landing zone. Keep an eye on your heat between warps.</p>
+        <a class="download" href="https://github.com/Buggrock/Unsafe-Warp-Pack-Mod/releases/download/v0.18.102/unsafe-warp-pack-0.18.102.zip"><span aria-hidden="true">↓</span> Download for HellForge 0.5</a>
+        <p class="release-meta">11.5 MiB ZIP · <a href="https://github.com/Buggrock/Unsafe-Warp-Pack-Mod/releases/tag/v0.18.102">Release notes</a></p>
+      </div>
+      <img class="poster" src="assets/warp-in-combat.jpg" width="960" height="682" alt="A Helldiver stands beneath glowing white rifts at a charged warp landing." fetchpriority="high">
+    </section>
+    <section class="wrap" id="gameplay" aria-labelledby="gameplay-title">
+      <h2 id="gameplay-title">Gameplay</h2>
+      <div class="clips">
+        <figure>
+          <video controls playsinline preload="none" poster="assets/unsafe.jpg" aria-labelledby="unsafe-caption"><source src="assets/unsafe.mp4" type="video/mp4"><a href="assets/unsafe.mp4">Watch Standard Unsafe</a></video>
+          <figcaption id="unsafe-caption">Standard Unsafe<small>Cross open ground in a single jump. Unsafe landings can leave you high above it.</small></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="assets/rapid.jpg" aria-labelledby="rapid-caption"><source src="assets/rapid.mp4" type="video/mp4"><a href="assets/rapid.mp4">Watch Rapid</a></video>
+          <figcaption id="rapid-caption">Rapid<small>Chain short jumps through a squad of bots and leave a trail of afterimages.</small></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="assets/charged.jpg" aria-labelledby="charged-caption"><source src="assets/charged.mp4" type="video/mp4"><a href="assets/charged.mp4">Watch Charged</a></video>
+          <figcaption id="charged-caption">Charged<small>Watch the landing field fracture around the diver after a charged jump.</small></figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="install"><h2>Installation</h2><div>
+        <ol><li>Enable <strong>HD2Runtime</strong> and <strong>Bingus Shared Loader</strong> in HellForge. This build was tested with HD2Runtime 0.50.1 and loader v20.</li>
+        <li>Open <strong>Mods → Add mods…</strong>, select the <a href="https://github.com/Buggrock/Unsafe-Warp-Pack-Mod/releases/download/v0.18.102/unsafe-warp-pack-0.18.102.zip">release ZIP</a>, then enable <strong>Unsafe Warp Pack</strong>.</li>
+        <li>For co-op, install the same ZIP and dependencies on every PC. Set each player to use their own statistics.</li></ol>
+        <p>Using <a href="https://buggrock.github.io/Flag-Shield-Projector/">Flag Shield Projector</a> 1.1.0 or 0.9.79? Place Warp Pack above it on every client and disable the older standalone animation patch. Compatibility is included.</p>
+      </div></section>
+      <section id="controls"><h2>Controls</h2><div><p>Equip the LIFT-182 Warp Pack to use these defaults.</p><dl class="keys">
+        <dt><kbd>7</kbd></dt><dd>Toggle Safe or Unsafe.</dd>
+        <dt><kbd>8</kbd></dt><dd>Cycle warp modes.</dd>
+        <dt><kbd>M</kbd></dt><dd>Tap for a Rapid warp. In Rapid mode, hold Space to repeat.</dd>
+        <dt><kbd>N</kbd></dt><dd>Tap for a Standard Unsafe warp.</dd>
+        <dt><kbd>J</kbd></dt><dd>Hold to charge. Release early for a shorter warp.</dd>
+        <dt><kbd>T</kbd></dt><dd>Mark the enemy under your reticle. Press again to release the lock.</dd>
+        <dt><kbd>Y</kbd></dt><dd>Toggle camera follow. Each mission starts with a free camera.</dd>
+        <dt><kbd>U</kbd></dt><dd>While locked, switch between orbit and random landings.</dd>
+      </dl></div></section>
+      <section id="target-lock"><h2>Target lock</h2><div>
+        <p>Tap <kbd>T</kbd> over an enemy to mark it. Only you see its brackets. With solid brackets, strafe and warp to circle the target. Tap <kbd>U</kbd> for dashed brackets and a random landing around it. From 40 m away, the landing band runs from 12 to 50 m from the enemy. Its outer edge updates after each jump.</p>
+        <p>A lock lasts 20 seconds. The purple pack icon and brackets drain as time runs out. Warping during the lock starts a 60-second cooldown when it ends. Release an unused lock and you can mark another enemy immediately.</p>
+        <p>Locked warps cost 5% of their usual heat. Rapid mode targets one third of its usual repeat interval. Terrain and simulation timing affect the actual landing rate.</p>
+      </div></section>
+      <section id="heat"><h2>Heat &amp; burnout</h2><div><p>Repeated warps build heat. The pack’s warning tone and HUD show when you are approaching a dangerous threshold. Warping again while hot can injure limbs, set the wearer on fire, or detonate the pack. A charged arrival spends the pack and releases an EMS field.</p></div></section>
+      <section id="options"><h2>Afterimage settings</h2><div><p>Enable <strong>Mod Options Menu</strong>, then open <strong>Esc → MODS → Unsafe Warp Pack</strong>. Adjust trail color, saturation, contrast, lifetime and quantity, then press <strong>Apply</strong>. Use color −1 to inherit your equipment colors or select a hue from 0 to 359. Your settings also control how other divers’ trails appear on your screen.</p></div></section>
+      <section id="credits"><h2>Sound credits</h2><div><ul>
+        <li><strong>Heat alarm</strong> · ZapSplat, <a href="https://www.zapsplat.com/">Emergency alarm beep tone warning 001 (42837)</a>. Edited for the heat warning.</li>
+        <li><strong>Charge</strong> · Zat_Dude, <a href="https://freesound.org/people/Zat_Dude/sounds/402112/">Acceleration</a>. CC0. Edited and looped.</li>
+        <li><strong>Transit</strong> · PMSFX, <a href="https://pmsfx.gumroad.com/l/plasmacore">Plasma Core, Energy Pitch Envelope 34</a>. Obtained from ZapSplat and edited for warp transit.</li>
+        <li><strong>Arrival</strong> · qubodup, <a href="https://freesound.org/people/qubodup/sounds/814046/">Explosion From Another Dimension</a>. CC0. Adapted for playback.</li>
+      </ul></div></section>
+    </div>
+  </main>
+  <footer><div class="wrap top"><span>Unsafe Warp Pack · Buggrock</span><a href="https://github.com/Buggrock/Unsafe-Warp-Pack-Mod/issues">Report an issue</a></div></footer>
+</body></html>
