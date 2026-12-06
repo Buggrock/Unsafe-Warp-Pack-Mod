@@ -10,7 +10,7 @@ Blink through a patrol, circle a marked enemy, or charge the LIFT-182 for a jump
 2. Open **Mods → Add mods…**, select the release ZIP and enable **Unsafe Warp Pack**.
 3. For co-op, use the same mod ZIP and dependencies on every PC and set each player to use their own statistics.
 
-If you also use Flag Shield Projector 1.1.0 or 0.9.79, place Warp Pack above it on every client. Disable any earlier standalone animation patch.
+If you also use Flag Shield Projector 1.1.0, place Warp Pack above it on every client.
 
 ## Controls
 
